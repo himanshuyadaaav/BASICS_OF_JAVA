@@ -1,6 +1,6 @@
 # BASICS_OF_JAVA ☕
 
-A complete Java programming repository with beginner to intermediate programs covering data types, operators, loops, conditional statements, switch cases, ternary operators, input/output, arrays, strings, methods, recursion, and logical problem-solving. Designed to strengthen Java fundamentals, coding logic, and preparation for DSA and technical interviews.
+A complete Java programming repository with beginner to intermediate programs covering data types, operators, loops, conditional statements, switch cases, ternary operators, input/output, arrays, strings, methods, recursion, Object-Oriented Programming (OOP), and logical problem-solving. Designed to strengthen Java fundamentals, coding logic, and preparation for DSA and technical interviews.
 
 This repository contains a collection of Java programs organized topic-wise for beginners and students learning programming fundamentals.
 
@@ -17,6 +17,7 @@ This repository contains a collection of Java programs organized topic-wise for 
 - Strings & Important String Methods
 - Methods (Types of Methods, Method Overloading)
 - Recursion
+- Object-Oriented Programming (Classes, Objects, Constructors, Encapsulation, Inheritance, Polymorphism)
 
 ## 📂 Programs
 
@@ -98,6 +99,28 @@ This repository contains a collection of Java programs organized topic-wise for 
 | `SumOfNatural.java` | Sum of first n natural numbers |
 | `Fibonacci.java` | Fibonacci series |
 
+### 10. Object-Oriented Programming (`OOP JAVA`)
+| Program | Description |
+|---|---|
+| `Main.java` | Entry point and basic program execution |
+| `Car.java`, `CarExample.java` | Creating basic classes and instantiating objects |
+| `TwoObjectsExample.java` | Working with multiple instances of a single class |
+| `ManyAttribute.java` | Defining and accessing multiple attributes in a class |
+| `ChangeTheValue.java`, `SetTheValue.java`, `Unchanged.java` | Modifying object state and `final`/constant attributes |
+| `Student.java`, `StudentInfo.java`, `StudentActivity.java` | Real-world entity modeling using classes and methods |
+| `ConstructorCreate.java`, `ParameterizedConstructor.java` | Default and parameterized constructors |
+| `ConstructorStudent.java`, `ConstructorOverloading.java` | Constructor overloading and practical student example |
+| `ConstructorWithMethod.java`, `ConstructorInheritance.java` | Combining constructors with methods and inheritance |
+| `ThisExample.java`, `ThisWithParameterized.java` | Using the `this` keyword to reference current objects |
+| `calculator.java`, `CalculatorWithParameter.java`, `CalculatorWithReturn.java` | Methods with parameters and return types |
+| `OverloadingExample.java`, `CarExampleOverloading.java` | Compile-time polymorphism via method overloading |
+| `StaticMethod.java`, `StaticMethod2.java` | Understanding `static` vs. instance methods |
+| `EncapsulationExample.java`, `EncapsulationExample2.java`, `EncapsulationEmployee.java` | Data hiding using `private` fields, getters, and setters |
+| `Animal.java`, `Dog.java`, `Cat.java`, `puppy.java` | Base and derived class hierarchies |
+| `SingleInheritance.java`, `MultiLevelInheritance.java`, `HierarchicalInheritance.java` | Single, multi-level, and hierarchical inheritance |
+| `InheritanceExample.java`, `InheritanceOverriding.java` | General inheritance and runtime polymorphism (overriding) |
+| `SuperKeyword.java` | Accessing parent class members and constructors using `super` |
+
 ## ▶️ How to Run
 
 ```bash
@@ -106,30 +129,3 @@ javac FileName.java
 
 # Run
 java FileName
-```
-
-Example:
-```bash
-javac HelloWorld.java
-java HelloWorld
-```
-
-## 🎯 Purpose
-
-- Build strong Java fundamentals
-- Improve programming logic
-- Practice coding concepts
-- Prepare for DSA and placements
-
-## 🛠️ Technologies Used
-
-- Java (JDK 8 or above)
-- VS Code / IntelliJ IDEA
-
-## 🤝 Contribution
-
-Suggestions and improvements are welcome. Feel free to fork the repo and open a pull request.
-
-## ⭐ Support
-
-If this repository helped you, give it a star!
