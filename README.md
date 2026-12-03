@@ -1,34 +1,135 @@
-# BASICS_OF_JAVA
-A complete Java programming repository with beginner to intermediate programs covering data types, operators, loops, conditional statements, switch cases, ternary operators, input/output, arrays, strings, and logical problem-solving. Designed to strengthen Java fundamentals, coding logic, and preparation for DSA and technical interviews.
+# BASICS_OF_JAVA ☕
 
-# Java Programming Practice Repository ☕
+A complete Java programming repository with beginner to intermediate programs covering data types, operators, loops, conditional statements, switch cases, ternary operators, input/output, arrays, strings, methods, recursion, and logical problem-solving. Designed to strengthen Java fundamentals, coding logic, and preparation for DSA and technical interviews.
 
 This repository contains a collection of Java programs organized topic-wise for beginners and students learning programming fundamentals.
 
-## Topics Covered
-- Data Types
-- Arithmetic Operators
-- Assignment Operators
-- Relational Operators
-- Logical Operators
-- If-Else Statements
-- If-Else Ladder
-- Switch Statements
-- Ternary Operators
-- For Loop
-- While Loop
-- Do-While Loop
-- Break & Continue Statements
-- User Input & Output
+## 📚 Topics Covered
 
-## Purpose
+- Data Types
+- Arithmetic, Assignment, Relational & Logical Operators
+- If-Else, If-Else Ladder & Switch Statements
+- Ternary Operators
+- For, While & Do-While Loops
+- Break & Continue Statements, Nested Loops
+- User Input & Output (Scanner)
+- 1D Arrays & 2D Arrays (Matrices)
+- Strings & Important String Methods
+- Methods (Types of Methods, Method Overloading)
+- Recursion
+
+## 📂 Programs
+
+### 1. Basics
+| Program | Description |
+|---|---|
+| `HelloWorld.java` | First Java program |
+| `DataTypesExample.java` | int, float, double, char, boolean |
+| `InputOutput.java` | Taking int, float and String input using Scanner |
+
+### 2. Operators
+| Program | Description |
+|---|---|
+| `ArithmeticOperators.java` | +, -, *, /, %, ++, -- |
+| `AssignmentOperators.java` | =, +=, -=, *=, /=, %= |
+| `RelationalOperators.java` | ==, !=, >, <, >=, <= |
+| `LogicalOperators.java` | &&, \|\|, ! |
+| `TernaryOperators.java` | Simple and nested ternary, max of two numbers, pass/fail |
+
+### 3. Conditional Statements
+| Program | Description |
+|---|---|
+| `Ifelse.java` | Even / Odd check |
+| `IfelseLadder.java` | Grade calculation from marks |
+| `SwitchStatements.java` | Day of the week using switch |
+
+### 4. Loops
+| Program | Description |
+|---|---|
+| `ForLoop.java` | Reverse counting, multiple variables in a for loop |
+| `WhileLoop.java` | Print numbers 1 to 5 |
+| `DoWhileLoop.java` | Do-while demonstration |
+| `LoopControlBreak.java` | break, continue and nested loops |
+
+### 5. Arrays (1D)
+| Program | Description |
+|---|---|
+| `AccessArray.java` | Access, modify and find array length |
+| `ArrayNewKeyword.java` | Creating arrays using the `new` keyword |
+| `ArrayLoop.java` | Traversing arrays forward and backward, sum of elements |
+| `ArrayForEach.java` | For-each loop on arrays |
+| `ArrayUserInput.java` | Taking array elements from the user |
+| `AverageOfDifferentAges.java` | Average of array elements |
+| `FindLowestAge.java` | Find the minimum element |
+| `TrackLowestHighestArray.java` | Find both min and max in one pass |
+
+### 6. Arrays (2D)
+| Program | Description |
+|---|---|
+| `Array2D.java` | Creating and printing 2D arrays |
+| `UserInput2D.java` | Taking 2D array input from the user |
+| `SumElement2D.java` | Sum of all elements of a matrix |
+| `LargestElement.java` | Largest element in a 2D array |
+| `MatrixAddition.java` | Addition of two 3x3 matrices |
+
+### 7. Strings
+| Program | Description |
+|---|---|
+| `StringBasic.java` | String declaration and printing |
+| `StringInputSingle.java` | Taking a full line of input with `nextLine()` |
+| `StringTraversing.java` | Traversing a string using `charAt()` |
+| `ImportantStringMethod.java` | length, charAt, toUpperCase, toLowerCase, equals, contains, substring, replace, trim |
+| `ReverseString.java` | Reverse a string |
+| `StringPalindrome.java` | Palindrome check |
+
+### 8. Methods
+| Program | Description |
+|---|---|
+| `MethodDemo.java` | Creating and calling a simple method |
+| `MethodWithIFELSE.java` | Method with parameters and conditions |
+| `TypesOfMethods.java` | With/without parameters and return values |
+| `NumbersDifferentOverloading.java` | Methods with different data types |
+
+### 9. Recursion
+| Program | Description |
+|---|---|
+| `SimpleRecursion.java` | Print numbers using recursion |
+| `FactorialRecursion.java` | Factorial of a number |
+| `SumOfNatural.java` | Sum of first n natural numbers |
+| `Fibonacci.java` | Fibonacci series |
+
+## ▶️ How to Run
+
+```bash
+# Compile
+javac FileName.java
+
+# Run
+java FileName
+```
+
+Example:
+```bash
+javac HelloWorld.java
+java HelloWorld
+```
+
+## 🎯 Purpose
+
 - Build strong Java fundamentals
 - Improve programming logic
 - Practice coding concepts
 - Prepare for DSA and placements
 
-## Technologies Used
-- Java
+## 🛠️ Technologies Used
+
+- Java (JDK 8 or above)
 - VS Code / IntelliJ IDEA
 
+## 🤝 Contribution
 
+Suggestions and improvements are welcome. Feel free to fork the repo and open a pull request.
+
+## ⭐ Support
+
+If this repository helped you, give it a star!
